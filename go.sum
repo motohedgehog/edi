@@ -909,6 +909,8 @@ gopkg.in/telebot.v4 v4.0.0-beta.10 h1:ygPTJJlLHeDiYd1A4E/5kufMRl6b8mft7YQxkFSkj7
 gopkg.in/telebot.v4 v4.0.0-beta.10/go.mod h1:jhcQjM/176jZm/s9Up/MzV5VFGPjyI8oiJhWvCMxayI=
 gopkg.in/telebot.v4 v4.0.0 h1:6hIwJPrYi7t4lCbWyThSeNfkxgZPR25Z/gxZeFrPO3k=
 gopkg.in/telebot.v4 v4.0.0/go.mod h1:jhcQjM/176jZm/s9Up/MzV5VFGPjyI8oiJhWvCMxayI=
+gopkg.in/telebot.v4 v4.0.1 h1:yE4B9D5vx48gSjKscRklY/Yt0+bPwxMiUNItGGLulgw=
+gopkg.in/telebot.v4 v4.0.1/go.mod h1:jhcQjM/176jZm/s9Up/MzV5VFGPjyI8oiJhWvCMxayI=
 gopkg.in/yaml.v2 v2.2.1/go.mod h1:hI93XBmqTisBFMUTm0b8Fm+jr3Dg1NNxqwp+5A1VGuI=
 gopkg.in/yaml.v2 v2.2.2/go.mod h1:hI93XBmqTisBFMUTm0b8Fm+jr3Dg1NNxqwp+5A1VGuI=
 gopkg.in/yaml.v2 v2.2.3/go.mod h1:hI93XBmqTisBFMUTm0b8Fm+jr3Dg1NNxqwp+5A1VGuI=

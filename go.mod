@@ -6,7 +6,7 @@ require (
 	github.com/adrg/xdg v0.5.3
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/spf13/viper v1.21.0
-	gopkg.in/telebot.v4 v4.0.0
+	gopkg.in/telebot.v4 v4.0.1
 	modernc.org/sqlite v1.64.0
 )
 

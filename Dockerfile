@@ -1,6 +1,6 @@
 # Pin the multi-platform index for the supported amd64 and arm64 builders.
 # Update it together with the Go toolchain in a reviewed dependency change.
-FROM golang:1.27.5-trixie@sha256:0927a69e8e51ee2a7c8a9eebd81faf0dc9b363f3192a7e84f8c9b41635565f3c AS build
+FROM golang:1.27.5-trixie@sha256:7431b4b97b9492df0caa432bb1ea7f2c82c7018d2f7a19ae682695d521b74ac2 AS build
 
 WORKDIR /src
 COPY go.mod go.sum ./

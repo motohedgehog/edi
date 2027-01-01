@@ -45,7 +45,7 @@ jobs:
           ref: ${{ github.workflow_sha }}
           path: tooling
       - name: Install git-cliff
-        uses: taiki-e/install-action@72c3ce8c13229c05980c8b8d810f42bc12148908 # v2.91.12
+        uses: taiki-e/install-action@3e258e9f8bebcb4a8b78db183a4c155b8469827b # v2.91.15
         with:
           tool: git-cliff@2.14.2
           fallback: none
